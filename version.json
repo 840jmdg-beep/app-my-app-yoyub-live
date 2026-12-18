@@ -1,0 +1,11 @@
+{
+  "id": "my-app-yoyub",
+  "name": "My App",
+  "version": 1,
+  "at": "2026-12-18T10:28:54.587Z",
+  "notes": "make ma an app for open play pickleball",
+  "online": false,
+  "files": {
+    "windows": "my-app.exe"
+  }
+}
